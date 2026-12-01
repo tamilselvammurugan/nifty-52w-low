@@ -343,7 +343,6 @@ BESTAGRO,Best Agrolife Limited,NSE
 BETA,Beta Drugs Limited,NSE
 BFINVEST,BF Investment Limited,NSE
 BFUTILITIE,BF Utilities Limited,NSE
-BGLOBAL,Bharatiya Global Infomedia Limited,NSE
 BGRENERGY,BGR Energy Systems Limited,NSE
 BHAGCHEM,Bhagiradha Chemicals & Industries Limited,NSE
 BHAGERIA,Bhageria Industries Limited,NSE
@@ -399,6 +398,7 @@ BOMDYEING,Bombay Dyeing & Mfg Company Limited,NSE
 BONDADA,Bondada Engineering Limited,NSE
 BONFIG,Bonfiglioli Transmissions Limited,NSE
 BONLON,Bonlon Industries Limited,NSE
+BONLON-RE,Bonlon Industries Limited-RE,NSE
 BORANA,Borana Weaves Limited,NSE
 BOROLTD,Borosil Limited,NSE
 BORORENEW,BOROSIL RENEWABLES LIMITED,NSE
@@ -465,7 +465,6 @@ CENTRUM,Centrum Capital Limited,NSE
 CENTUM,Centum Electronics Limited,NSE
 CENTURYPLY,Century Plyboards (India) Limited,NSE
 CERA,Cera Sanitaryware Limited,NSE
-CEREBRAINT,Cerebra Integrated Technologies Limited,NSE
 CESC,CESC Limited,NSE
 CEWATER,Concord Enviro Systems Limited,NSE
 CFEL,Confidence Futuristic Energetech Limited,NSE
@@ -490,12 +489,10 @@ CIFL,Capital India Finance Limited,NSE
 CINELINE,Cineline India Limited,NSE
 CINEVISTA,Cinevista Limited,NSE
 CIPLA,Cipla Limited,NSE
-CLCIND,CLC Industries Limited,NSE
 CLEAN,Clean Science and Technology Limited,NSE
 CLEANMAX,Clean Max Enviro Energy Solutions Limited,NSE
 CLEDUCATE,CL Educate Limited,NSE
 CLSEL,Chaman Lal Setia Exports Limited,NSE
-CMICABLES,CMI Limited,NSE
 CMLL,Caliber Mining and Logistics Limited,NSE
 CMPDI,Central Mine Planning & Design Institute Limited,NSE
 CMRGREEN,CMR Green Technologies Limited,NSE
@@ -667,7 +664,6 @@ ECORECO,Eco Recycling Limited,NSE
 ECOSMOBLTY,Ecos (India) Mobility & Hospitality Limited,NSE
 EDELALTS,EAAA India Alternatives Limited,NSE
 EDELWEISS,Edelweiss Financial Services Limited,NSE
-EDUCOMP,Educomp Solutions Limited,NSE
 EFCIL,EFC (I) Limited,NSE
 EICHERMOT,Eicher Motors Limited,NSE
 EIDPARRY,EID Parry India Limited,NSE
@@ -1085,6 +1081,7 @@ INDTERRAIN,Indian Terrain Fashions Limited,NSE
 INDTONER,Indian Toners & Developers Limited,NSE
 INDUSINDBK,IndusInd Bank Limited,NSE
 INDUSTOWER,Indus Towers Limited,NSE
+INFINIUM,Infinium Pharmachem Limited,NSE
 INFOBEAN,InfoBeans Technologies Limited,NSE
 INFOMEDIA,Infomedia Press Limited,NSE
 INFY,Infosys Limited,NSE
@@ -1328,7 +1325,6 @@ LANCORHOL,Lancor Holdings Limited,NSE
 LANDMARK,Landmark Cars Limited,NSE
 LANDSMILL,Landsmill Green Limited,NSE
 LAOPALA,La Opala RG Limited,NSE
-LASA,Lasa Supergenerics Limited,NSE
 LASERPOWER,Laser Power & Infra Limited,NSE
 LATENTVIEW,Latent View Analytics Limited,NSE
 LATTEYS,Latteys Industries Limited,NSE
@@ -1562,7 +1558,6 @@ MVGJL,Manoj Vaibhav Gems N Jewellers Limited,NSE
 MWL,Mangalam Worldwide Limited,NSE
 MYSORPETRO,Mysore Petro Chemicals Limited,NSE
 NACLIND,NACL Industries Limited,NSE
-NAGAFERT,Nagarjuna Fertilizers and Chemicals Limited,NSE
 NAGREEKCAP,Nagreeka Capital & Infrastructure Limited,NSE
 NAGREEKEXP,Nagreeka Exports Limited,NSE
 NAHARCAP,Nahar Capital and Financial Services Limited,NSE
@@ -1817,7 +1812,6 @@ PRANAV,Pranav Constructions Limited,NSE
 PRASOLCHEM,Prasol Chemicals Limited,NSE
 PRAVEG,Praveg Limited,NSE
 PRAXIS,Praxis Home Retail Limited,NSE
-PRAXIS-RE3,Praxis Home Retail Limited-RE,NSE
 PRECAM,Precision Camshafts Limited,NSE
 PRECOT,Precot Limited,NSE
 PRECWIRE,Precision Wires India Limited,NSE
@@ -1879,7 +1873,6 @@ RAJRATAN,Rajratan Global Wire Limited,NSE
 RAJRILTD,Raj Rayon Industries Limited,NSE
 RAJSREESUG,Rajshree Sugars & Chemicals Limited,NSE
 RAJTV,Raj Television Network Limited,NSE
-RAJVIR,Rajvir Industries Limited,NSE
 RALLIS,Rallis India Limited,NSE
 RAMANEWS,Shree Rama Newsprint Limited,NSE
 RAMAPHO,Rama Phosphates Limited,NSE
@@ -2060,7 +2053,6 @@ SEDEMAC,SEDEMAC Mechatronics Limited,NSE
 SEIL,Shanti Educational Initiatives Limited,NSE
 SEJALLTD,Sejal Glass Limited,NSE
 SEKURITIND,Saint Gobain Sekurit India Limited,NSE
-SELMC,SEL Manufacturing Company Limited,NSE
 SEMAC,Semac Construction Limited,NSE
 SENCO,Senco Gold Limited,NSE
 SENORES,Senores Pharmaceuticals Limited,NSE
@@ -2164,7 +2156,6 @@ SJS,S.J.S. Enterprises Limited,NSE
 SJVN,SJVN Limited,NSE
 SKFINDIA,SKF India Limited,NSE
 SKFINDUS,SKF India (Industrial) Limited,NSE
-SKIL,SKIL Infrastructure Limited,NSE
 SKIPPER,Skipper Limited,NSE
 SKMEGGPROD,SKM Egg Products Export (India) Limited,NSE
 SKYGOLD,SKY GOLD AND DIAMONDS LIMITED,NSE
@@ -2474,7 +2465,6 @@ UNITDSPR,United Spirits Limited,NSE
 UNITECH,Unitech Limited,NSE
 UNITEDPOLY,United Polyfab Gujarat Limited,NSE
 UNITEDTEA,The United Nilgiri Tea Estates Company Limited,NSE
-UNIVAFOODS,Univa Foods Limited,NSE
 UNIVASTU,Univastu India Limited,NSE
 UNIVCABLES,Universal Cables Limited,NSE
 UNIVPHOTO,Universus Photo Imagings Limited,NSE
