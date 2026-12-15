@@ -1,66 +1,63 @@
 Company,Symbol,Segment,LTP,Day low,Support,Type,Times held,Last held,% from support,Day change %,Status
-REC Ltd.,RECLTD,Midcap 150,285.95,284.9,288.05,Swing-low zone,2,2026-11-18,-0.73,-0.78,Holding
-GE Vernova T&D India Ltd.,GVT&D,Midcap 150,4108.0,4058.8,4130.3,Swing-low zone,2,2026-09-29,-0.54,-1.15,Holding
-Jindal Stainless Ltd.,JSL,Midcap 150,691.0,687.05,694.73,Swing-low zone,3,2026-11-25,-0.54,-1.26,Holding
-Jindal Steel Ltd.,JINDALSTEL,Nifty 100,1100.4,1091.1,1105.55,Swing-low zone,2,2026-06-11,-0.47,-0.78,Holding
-SRF Ltd.,SRF,Midcap 150,2636.0,2594.8,2646.9,Swing-low zone,2,2026-06-29,-0.41,-1.64,Holding
-Tata Investment Corporation Ltd.,TATAINVEST,Midcap 150,617.5,616.1,619.97,Swing-low zone,3,2026-09-09,-0.4,-1.66,Holding
-NHPC Ltd.,NHPC,Midcap 150,76.77,76.48,77.03,200-day avg,-,-,-0.34,-0.38,Holding
-Hindustan Copper Ltd.,HINDCOPPER,Midcap 150,393.0,390.4,394.0,Swing-low zone,4,2026-11-25,-0.25,-1.14,Holding
-Jubilant Foodworks Ltd.,JUBLFOOD,Midcap 150,409.55,407.35,410.52,Swing-low zone,4,2026-07-24,-0.24,-1.31,Holding
-SBI Cards and Payment Services Ltd.,SBICARD,Midcap 150,560.5,557.65,561.83,Swing-low zone,2,2026-11-19,-0.24,-0.25,Holding
-Oil India Ltd.,OIL,Midcap 150,426.0,421.05,426.78,Swing-low zone,2,2026-11-05,-0.18,-0.23,Holding
-Tata Motors Ltd.,TMCV,Nifty 100,413.0,410.6,413.72,Swing-low zone,4,2026-12-03,-0.18,-3.14,Holding
-Authum Investment & Infrastructure Ltd.,AIIL,Midcap 150,526.95,522.1,527.23,Swing-low zone,2,2026-10-01,-0.05,-1.47,Holding
-Shree Cement Ltd.,SHREECEM,Midcap 150,23885.0,23780.0,23895.0,Swing-low zone,2,2026-05-20,-0.04,-1.02,Holding
-ITC Ltd.,ITC,Nifty 100,300.6,299.1,300.28,Swing-low zone,4,2026-12-04,0.11,-1.6,Holding
-Tata Capital Ltd.,TATACAP,Nifty 100,337.7,333.85,337.32,200-day avg,-,-,0.11,-0.12,Holding
-Hero MotoCorp Ltd.,HEROMOTOCO,Midcap 150,5257.5,5125.5,5249.88,200-day avg,-,-,0.15,-4.45,Holding
-Indian Railway Catering And Tourism Corporation Ltd.,IRCTC,Midcap 150,438.9,438.2,438.0,Swing-low zone,2,2026-11-19,0.21,-0.57,Holding
-Piramal Finance Ltd.,PIRAMALFIN,Midcap 150,1786.7,1781.2,1782.65,Swing-low zone,2,2026-10-29,0.23,-0.5,Holding
-Reliance Industries Ltd.,RELIANCE,Nifty 100,1283.7,1276.8,1280.65,Swing-low zone,4,2026-08-31,0.24,-0.08,Holding
-IDFC First Bank Ltd.,IDFCFIRSTB,Midcap 150,83.44,82.77,83.22,Swing-low zone,3,2026-08-31,0.26,-0.47,Holding
-L&T Finance Ltd.,LTF,Midcap 150,269.0,265.45,268.2,Swing-low zone,2,2026-11-20,0.3,0.3,Holding
-Canara Bank,CANBK,Nifty 100,131.13,130.2,130.73,200-day avg,-,-,0.31,-3.58,Holding
-Mahindra & Mahindra Financial Services Ltd.,M&MFIN,Midcap 150,275.0,273.85,273.5,Swing-low zone,2,2026-06-11,0.55,-0.2,Holding
-Bharat Petroleum Corporation Ltd.,BPCL,Nifty 100,300.6,297.7,298.81,Swing-low zone,4,2026-11-18,0.6,-1.44,Holding
-GMR Airports Ltd.,GMRAIRPORT,Midcap 150,92.93,92.13,92.3,Swing-low zone,3,2026-09-16,0.69,-3.52,Holding
-Rail Vikas Nigam Ltd.,RVNL,Midcap 150,185.34,184.0,184.0,Swing-low zone,2,2026-12-04,0.73,-1.02,Holding
-Thermax Ltd.,THERMAX,Midcap 150,2677.4,2671.0,2657.3,Swing-low zone,2,2026-11-26,0.76,0.14,Holding
-Astral Ltd.,ASTRAL,Midcap 150,1229.9,1224.0,1220.25,Swing-low zone,2,2026-11-23,0.79,0.71,Holding
-MRF Ltd.,MRF,Midcap 150,130095.0,129390.0,128973.33,Swing-low zone,3,2026-11-27,0.87,0.43,Holding
-Ashok Leyland Ltd.,ASHOKLEY,Midcap 150,150.93,149.7,149.53,Swing-low zone,2,2026-06-23,0.94,-0.9,Holding
-Bharti Hexacom Ltd.,BHARTIHEXA,Midcap 150,1503.4,1496.0,1486.38,Swing-low zone,4,2026-12-04,1.15,-0.1,Holding
-Hitachi Energy India Ltd.,POWERINDIA,Nifty 100,30790.0,30455.0,30435.0,Swing-low zone,2,2026-07-28,1.17,1.12,Holding
-Asian Paints Ltd.,ASIANPAINT,Nifty 100,2628.7,2608.3,2596.27,Swing-low zone,3,2026-08-19,1.25,0.46,Holding
-Power Finance Corporation Ltd.,PFC,Nifty 100,315.8,315.0,311.82,Swing-low zone,2,2026-10-26,1.27,-0.39,Holding
-Nestle India Ltd.,NESTLEIND,Nifty 100,1287.3,1275.5,1270.23,Swing-low zone,3,2026-12-03,1.34,-0.03,Holding
-NLC India Ltd.,NLCINDIA,Midcap 150,226.04,223.11,223.01,Swing-low zone,2,2026-11-25,1.36,0.9,Holding
-ICICI Life Insurance Ltd.,ICICILIFE,Midcap 150,464.0,455.25,457.4,Swing-low zone,2,2026-09-10,1.44,1.31,Holding
-MphasiS Ltd.,MPHASIS,Midcap 150,2420.0,2390.1,2385.15,Swing-low zone,2,2026-08-27,1.46,0.79,Holding
-Indus Towers Ltd.,INDUSTOWER,Midcap 150,377.4,371.8,371.77,Swing-low zone,4,2026-12-04,1.51,0.64,Holding
-Varun Beverages Ltd.,VBL,Nifty 100,421.55,416.7,415.2,Swing-low zone,2,2026-11-19,1.53,0.85,Holding
-Shriram Finance Ltd.,SHRIRAMFIN,Nifty 100,898.0,893.3,884.0,Swing-low zone,2,2026-06-11,1.58,-0.87,Holding
-National Aluminium Co. Ltd.,NATIONALUM,Midcap 150,297.75,295.45,293.1,Swing-low zone,2,2026-12-04,1.59,0.49,Holding
-Tata Consultancy Services Ltd.,TCS,Nifty 100,2614.5,2602.1,2573.15,Swing-low zone,2,2026-02-24,1.61,-1.21,Holding
-JSW Steel Ltd.,JSWSTEEL,Nifty 100,1309.2,1299.9,1288.35,Swing-low zone,2,2026-12-04,1.62,0.15,Holding
-TVS Motor Company Ltd.,TVSMOTOR,Nifty 100,4390.0,4240.0,4319.7,Swing-low zone,3,2026-12-01,1.63,-2.01,Holding
-CG Power and Industrial Solutions Ltd.,CGPOWER,Nifty 100,785.0,780.9,771.62,Swing-low zone,2,2026-11-25,1.73,-0.01,Holding
-EMBASSY OFFICE PARKS REIT,EMBASSY,Midcap 150,432.05,425.51,424.19,Swing-low zone,5,2026-10-01,1.85,1.26,Holding
-Max Healthcare Institute Ltd.,MAXHEALTH,Nifty 100,1094.3,1081.9,1074.4,Swing-low zone,2,2026-07-24,1.85,1.15,Holding
-Coal India Ltd.,COALINDIA,Nifty 100,387.75,385.4,380.5,Swing-low zone,2,2026-11-25,1.91,-0.46,Holding
-Bajaj Auto Ltd.,BAJAJ-AUTO,Nifty 100,10633.0,10218.0,10432.34,200-day avg,-,-,1.92,1.75,Holding
-Siemens Ltd.,SIEMENS,Nifty 100,3696.5,3655.0,3622.88,200-day avg,-,-,2.03,1.81,Holding
-Dixon Technologies (India) Ltd.,DIXON,Midcap 150,12570.0,12333.0,12318.76,200-day avg,-,-,2.04,1.2,Holding
-Lupin Ltd.,LUPIN,Midcap 150,2115.0,2093.5,2071.65,Swing-low zone,2,2026-02-02,2.09,1.68,Holding
-Alkem Laboratories Ltd.,ALKEM,Midcap 150,5203.0,5141.5,5080.0,Swing-low zone,5,2026-11-23,2.42,1.62,Holding
-AU Small Finance Bank Ltd.,AUBANK,Midcap 150,969.8,957.5,946.45,Swing-low zone,3,2026-06-11,2.47,1.54,Holding
-Power Grid Corporation of India Ltd.,POWERGRID,Nifty 100,268.25,265.1,261.66,Swing-low zone,5,2026-09-16,2.52,1.05,Holding
-Fertilisers and Chemicals Travancore Ltd.,FACT,Midcap 150,794.0,778.15,772.22,Swing-low zone,3,2026-12-04,2.82,1.94,Holding
-Indian Renewable Energy Development Agency Ltd.,IREDA,Midcap 150,121.3,117.7,117.79,Swing-low zone,3,2026-08-04,2.98,2.77,Holding
-Maruti Suzuki India Ltd.,MARUTI,Nifty 100,13655.0,13326.0,13246.0,Swing-low zone,3,2026-12-02,3.09,-0.69,Holding
-Federal Bank Ltd.,FEDERALBNK,Midcap 150,350.35,343.05,339.85,Swing-low zone,2,2026-12-03,3.09,1.29,Holding
-Hindalco Industries Ltd.,HINDALCO,Nifty 100,924.7,909.0,895.87,Swing-low zone,3,2026-03-02,3.22,2.13,Holding
-Voltas Ltd.,VOLTAS,Midcap 150,1236.3,1209.7,1196.47,Swing-low zone,3,2026-06-02,3.33,0.19,Holding
-Coromandel International Ltd.,COROMANDEL,Midcap 150,2049.5,1963.8,1960.77,200-day avg,-,-,4.53,2.81,Holding
-JSW Infrastructure Ltd.,JSWINFRA,Midcap 150,324.3,321.7,328.3,Swing-low zone,2,2026-11-17,-1.22,-2.28,Broke today
+Indian Renewable Energy Development Agency Ltd.,IREDA,Midcap 150,118.87,118.55,119.82,200-day avg,-,-,-0.8,-2.0,Holding
+Reliance Industries Ltd.,RELIANCE,Nifty 100,1271.0,1270.3,1280.65,Swing-low zone,4,2026-08-31,-0.75,-0.99,Holding
+Oil & Natural Gas Corporation Ltd.,ONGC,Nifty 100,218.0,218.0,219.58,Swing-low zone,3,2026-12-03,-0.72,-0.91,Holding
+Canara Bank,CANBK,Nifty 100,129.74,129.6,130.63,200-day avg,-,-,-0.68,-1.06,Holding
+Mahindra & Mahindra Financial Services Ltd.,M&MFIN,Midcap 150,271.75,271.15,273.5,Swing-low zone,2,2026-06-11,-0.64,-1.18,Holding
+AU Small Finance Bank Ltd.,AUBANK,Midcap 150,956.7,950.5,962.22,Swing-low zone,3,2026-07-23,-0.57,-1.35,Holding
+Asian Paints Ltd.,ASIANPAINT,Nifty 100,2611.2,2603.3,2622.05,Swing-low zone,2,2026-07-24,-0.41,-0.67,Holding
+L&T Finance Ltd.,LTF,Midcap 150,267.15,267.15,268.2,Swing-low zone,2,2026-11-20,-0.39,-0.69,Holding
+ITC Ltd.,ITC,Nifty 100,299.1,296.95,300.28,Swing-low zone,4,2026-12-04,-0.39,-0.5,Holding
+Varun Beverages Ltd.,VBL,Nifty 100,413.7,412.8,415.2,Swing-low zone,2,2026-11-19,-0.36,-1.86,Holding
+Alkem Laboratories Ltd.,ALKEM,Midcap 150,5170.0,5151.5,5177.0,Swing-low zone,3,2026-08-14,-0.14,-0.63,Holding
+EMBASSY OFFICE PARKS REIT,EMBASSY,Midcap 150,429.87,429.0,430.21,Swing-low zone,2,2026-08-20,-0.08,-0.5,Holding
+Rail Vikas Nigam Ltd.,RVNL,Midcap 150,183.86,182.01,184.0,Swing-low zone,2,2026-12-04,-0.08,-0.8,Holding
+Patanjali Foods Ltd.,PATANJALI,Midcap 150,329.5,318.6,329.5,Swing-low zone,2,2026-07-24,0.0,-6.91,Holding
+Jindal Steel Ltd.,JINDALSTEL,Nifty 100,1089.7,1083.3,1087.8,Swing-low zone,4,2026-12-07,0.17,-0.97,Holding
+NLC India Ltd.,NLCINDIA,Midcap 150,223.53,221.46,223.01,Swing-low zone,2,2026-11-25,0.23,-1.11,Holding
+Tata Capital Ltd.,TATACAP,Nifty 100,338.05,335.25,337.23,200-day avg,-,-,0.24,0.1,Holding
+Bharti Hexacom Ltd.,BHARTIHEXA,Midcap 150,1492.4,1487.1,1486.38,Swing-low zone,4,2026-12-04,0.41,-0.73,Holding
+Torrent Power Ltd.,TORNTPOWER,Midcap 150,1153.5,1150.0,1148.25,Swing-low zone,2,2026-11-27,0.46,-3.36,Holding
+Fortis Healthcare Ltd.,FORTIS,Midcap 150,882.0,875.6,877.58,Swing-low zone,3,2026-08-12,0.5,-1.21,Holding
+Astral Ltd.,ASTRAL,Midcap 150,1227.0,1224.1,1218.77,Swing-low zone,3,2026-12-07,0.68,-0.24,Holding
+Infosys Ltd.,INFY,Nifty 100,1164.1,1164.1,1156.07,200-day avg,-,-,0.69,-2.11,Holding
+Bharat Petroleum Corporation Ltd.,BPCL,Nifty 100,301.0,295.2,298.81,Swing-low zone,4,2026-11-18,0.73,0.13,Holding
+Power Grid Corporation of India Ltd.,POWERGRID,Nifty 100,263.5,261.4,261.57,Swing-low zone,6,2026-12-07,0.74,-1.77,Holding
+Indian Railway Catering And Tourism Corporation Ltd.,IRCTC,Midcap 150,442.05,436.0,438.0,Swing-low zone,2,2026-11-19,0.92,0.72,Holding
+Hitachi Energy India Ltd.,POWERINDIA,Nifty 100,30745.0,30580.0,30435.0,Swing-low zone,2,2026-07-28,1.02,-0.15,Holding
+Indian Overseas Bank,IOB,Midcap 150,30.24,30.16,29.93,Swing-low zone,3,2026-12-04,1.02,-1.82,Holding
+JSW Steel Ltd.,JSWSTEEL,Nifty 100,1302.5,1295.1,1288.35,Swing-low zone,2,2026-12-04,1.1,-0.51,Holding
+Coal India Ltd.,COALINDIA,Nifty 100,384.95,384.75,380.5,Swing-low zone,2,2026-11-25,1.17,-0.72,Holding
+Adani Enterprises Ltd.,ADANIENT,Nifty 100,2444.7,2443.0,2415.4,Swing-low zone,2,2026-10-27,1.21,-0.86,Holding
+MRF Ltd.,MRF,Midcap 150,131280.0,129600.0,129679.05,200-day avg,-,-,1.23,0.91,Holding
+ICICI Life Insurance Ltd.,ICICILIFE,Midcap 150,463.5,455.1,457.4,Swing-low zone,2,2026-09-10,1.33,-0.11,Holding
+Power Finance Corporation Ltd.,PFC,Nifty 100,316.0,314.2,311.82,Swing-low zone,2,2026-10-26,1.34,0.06,Holding
+Lupin Ltd.,LUPIN,Midcap 150,2100.1,2090.1,2071.65,Swing-low zone,2,2026-02-02,1.37,-0.7,Holding
+Tata Steel Ltd.,TATASTEEL,Nifty 100,160.0,159.95,157.74,Swing-low zone,2,2026-12-04,1.44,-0.62,Holding
+Nestle India Ltd.,NESTLEIND,Nifty 100,1288.8,1281.2,1270.23,Swing-low zone,3,2026-12-03,1.46,0.12,Holding
+Shriram Finance Ltd.,SHRIRAMFIN,Nifty 100,897.0,890.0,884.0,Swing-low zone,2,2026-06-11,1.47,-0.11,Holding
+Ashok Leyland Ltd.,ASHOKLEY,Midcap 150,151.81,150.53,149.53,Swing-low zone,2,2026-06-23,1.52,0.58,Holding
+Abbott India Ltd.,ABBOTINDIA,Midcap 150,27005.0,26730.0,26586.58,200-day avg,-,-,1.57,-1.33,Holding
+Nippon Life India Asset Management Ltd.,NAM-INDIA,Midcap 150,1048.4,1035.1,1032.15,Swing-low zone,2,2026-10-01,1.57,-1.21,Holding
+Thermax Ltd.,THERMAX,Midcap 150,2701.6,2670.7,2657.3,Swing-low zone,2,2026-11-26,1.67,0.9,Holding
+GMR Airports Ltd.,GMRAIRPORT,Midcap 150,93.85,92.0,92.3,Swing-low zone,3,2026-09-16,1.68,0.99,Holding
+Tata Investment Corporation Ltd.,TATAINVEST,Midcap 150,603.05,600.8,592.25,Swing-low zone,2,2026-10-12,1.82,-2.34,Holding
+National Aluminium Co. Ltd.,NATIONALUM,Midcap 150,298.5,291.3,293.1,Swing-low zone,2,2026-12-04,1.84,0.25,Holding
+Piramal Finance Ltd.,PIRAMALFIN,Midcap 150,1815.5,1774.3,1782.65,Swing-low zone,2,2026-10-29,1.84,1.61,Holding
+Bajaj Finance Ltd.,BAJFINANCE,Nifty 100,1094.7,1087.7,1074.48,Swing-low zone,2,2026-11-20,1.88,-0.8,Holding
+Shree Cement Ltd.,SHREECEM,Midcap 150,23735.0,23235.0,23290.0,Swing-low zone,2,2026-06-10,1.91,-0.63,Holding
+Hero MotoCorp Ltd.,HEROMOTOCO,Midcap 150,5352.0,5247.0,5248.21,200-day avg,-,-,1.98,1.8,Holding
+Jindal Stainless Ltd.,JSL,Midcap 150,684.0,678.0,670.31,Swing-low zone,4,2026-11-06,2.04,-1.01,Holding
+Max Healthcare Institute Ltd.,MAXHEALTH,Nifty 100,1096.4,1081.6,1074.4,Swing-low zone,2,2026-07-24,2.05,0.19,Holding
+GE Vernova T&D India Ltd.,GVT&D,Midcap 150,4108.6,4085.1,4025.0,Swing-low zone,2,2026-11-25,2.08,0.01,Holding
+Life Insurance Corporation of India,LICI,Midcap 150,416.25,410.7,407.46,200-day avg,-,-,2.16,1.03,Holding
+Tata Consultancy Services Ltd.,TCS,Nifty 100,2630.0,2597.7,2573.15,Swing-low zone,2,2026-02-24,2.21,0.59,Holding
+Authum Investment & Infrastructure Ltd.,AIIL,Midcap 150,528.3,523.65,516.84,200-day avg,-,-,2.22,0.26,Holding
+JSW Infrastructure Ltd.,JSWINFRA,Midcap 150,318.3,315.0,310.95,Swing-low zone,2,2026-07-30,2.36,-1.85,Holding
+CG Power and Industrial Solutions Ltd.,CGPOWER,Nifty 100,790.0,782.15,771.62,Swing-low zone,2,2026-11-25,2.38,0.64,Holding
+ICICI Lombard General Insurance Company Ltd.,ICICIGI,Midcap 150,1659.5,1642.5,1619.15,Swing-low zone,2,2026-08-10,2.49,-0.87,Holding
+SRF Ltd.,SRF,Midcap 150,2670.3,2629.3,2598.87,Swing-low zone,3,2026-07-30,2.75,1.3,Holding
+Exide Industries Ltd.,EXIDEIND,Midcap 150,394.2,388.2,383.22,200-day avg,-,-,2.87,-0.68,Holding
+Bajaj Auto Ltd.,BAJAJ-AUTO,Nifty 100,10763.0,10566.0,10435.6,200-day avg,-,-,3.14,1.22,Holding
+Biocon Ltd.,BIOCON,Midcap 150,421.0,408.15,407.07,Swing-low zone,3,2026-08-17,3.42,2.43,Holding
+IDFC First Bank Ltd.,IDFCFIRSTB,Midcap 150,82.2,81.91,83.07,Swing-low zone,4,2026-12-07,-1.05,-1.49,Broke today
